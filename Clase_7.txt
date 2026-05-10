@@ -1,0 +1,2 @@
+echo "Hola Mundo 7"
+pause
